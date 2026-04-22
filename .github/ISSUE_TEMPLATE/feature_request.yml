@@ -1,0 +1,58 @@
+name: "💡 Feature Request"
+description: "Suggest a new feature or improvement."
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, please check the [Roadmap](https://github.com/manavendrayadav/vuln-ticket-automator#roadmap) — your idea may already be planned.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What problem does this solve?"
+      description: "Describe the pain point or limitation you're experiencing."
+      placeholder: "Every time I try to... I have to... which is slow because..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Proposed solution"
+      description: "Describe what you'd like to see. Be as specific as possible."
+      placeholder: "Add a YAML config file where users can map their column names to the required field names..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives considered"
+      description: "Any workarounds you've tried, or other approaches you considered."
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: "Which area does this affect?"
+      options:
+        - "File ingestion (Excel / CSV parsing)"
+        - "ServiceNow API integration"
+        - "New ITSM platform support (Jira, Freshservice, etc.)"
+        - "UI / Streamlit interface"
+        - "Configuration / environment setup"
+        - "Documentation"
+        - "Other"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "Checklist"
+      options:
+        - label: "I have searched existing issues and this is not a duplicate."
+          required: true
+        - label: "I have checked the Roadmap and this is not already planned."
+          required: true

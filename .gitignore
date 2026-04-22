@@ -20,3 +20,9 @@ Thumbs.db
 # Editor
 .vscode/
 .idea/
+
+# One-time utility scripts
+generate_sample_data.py
+
+# Windows
+desktop.ini
