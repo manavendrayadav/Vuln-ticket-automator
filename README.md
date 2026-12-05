@@ -104,7 +104,7 @@ A sanitised sample file is included so you can explore the UI immediately:
 sample_data/sample_vuln_export.xlsx
 ```
 
-Upload it in the app, pick **Vulnerability tickets**, and click **Create tickets** — credentials are validated before any API calls are made, so it's safe to explore.
+Upload the sample and inspect the UI without clicking **Create tickets**. There is no dry-run mode: if an instance URL and credentials are configured, clicking **Create tickets** sends real requests and can create incidents and attachments. Use a dedicated test instance and test data when exercising ticket creation. Duplicate detection is not currently implemented.
 
 ---
 
